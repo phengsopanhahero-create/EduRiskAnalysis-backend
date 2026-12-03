@@ -1,3 +1,4 @@
+#code copy tam kru
 from fastapi import FastAPI
 
 app = FastAPI(
